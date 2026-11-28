@@ -1,0 +1,11 @@
+.dart_tool/
+.flutter-plugins-dependencies
+.packages
+build/
+coverage/
+.pub/
+.pub-cache/
+.idea/
+*.iml
+/pubspec.lock
+/example/pubspec.lock
